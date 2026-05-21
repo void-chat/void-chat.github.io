@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>VoidChat</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="join-screen">
+
+  <h1>VOIDCHAT</h1>
+
+  <p class="subtitle">
+    Anonymous temporary chat
+  </p>
+
+  <input
+    id="name"
+    placeholder="Nickname (optional)"
+  >
+
+  <input
+    id="room"
+    placeholder="Room name"
+  >
+
+  <button onclick="joinChat()">
+    Join Chat
+  </button>
+
+</div>
+
+<div class="chat-screen hidden">
+
+  <div class="topbar">
+
+    <div>
+      Room:
+      <span id="roomName"></span>
+    </div>
+
+    <div id="onlineCount">
+      1 online
+    </div>
+
+  </div>
+
+  <div id="messages"></div>
+
+  <div class="bottom">
+
+    <input
+      id="messageInput"
+      placeholder="Type message..."
+    >
+
+    <button onclick="sendMessage()">
+      Send
+    </button>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
